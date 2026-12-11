@@ -30,13 +30,12 @@ All glasses satisfy the budget (< 10× S-BSL7) and melt frequency (medium or hig
 
 ---
 
-## Nominal & Tolerance Analysis Results
+## Tolerance Analysis Results
 
 Using the image plane as an axial focus compensator and element-specific tolerances (5 fringes power, 1–2 fringes irregularity, ±0.025–0.050 mm thickness/airspace, ±0.025–0.045 mm decenter, 2–5 arcmin element tilt), the system meets all image-quality requirements across every aperture diameter:
 
 | Criterion / Metric | Requirement (18 mm) | 18 mm Stop (F/10) | 9 mm Stop (F/20) | 6 mm Stop (F/30) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Nominal RMS WFE** | Diffraction-limited | **0.0402 waves** | — | — |
 | **RSS Tolerancing (18 mm Flat FOV)** | **< 0.0700 waves** | **0.0699 waves** | **0.0296 waves** | **0.0194 waves** |
 | **Monte Carlo 90th Percentile (26 mm Curved FOV, 200 trials)** | **< 0.1000 waves** | **0.0947 waves** | **0.0419 waves** | **0.0285 waves** |
 
